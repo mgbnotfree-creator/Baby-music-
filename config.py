@@ -23,13 +23,13 @@ UPDATES_CHANNEL  = os.getenv("UPDATES_CHANNEL", "https://t.me/RIYA_MUSIC_BOT_786
 SUPPORT_GROUP    = os.getenv("SUPPORT_GROUP", "https://t.me/DEVIL_HOUSE_WELLCOM")
 SOURCE_URL       = os.getenv("SOURCE_URL", "https://t.me/RIYA_MUSIC_BOT_786")
 LOGGER_ID        = int(os.getenv("LOGGER_ID", "0"))
-PING_IMG_URL     = os.getenv("PING_IMG_URL", "https://files.catbox.moe/ddzvc0.jpg")
+PING_IMG_URL     = os.getenv("PING_IMG_URL", "https://i.imgur.com/c0CtlKS.jpeg")
 SESSION_NAME     = os.getenv("SESSION_NAME", "BABYMUSIC")
 PORT             = int(os.getenv("PORT", 10000))
 
 # ── Download config (cookies first, API as fallback) ─────────────────────────
-API_URL   = (os.getenv("API_URL") or os.getenv("YT_API_URL") or "").strip().rstrip("/")
-API_KEY   = (os.getenv("API_KEY") or os.getenv("YT_API_KEY") or "").strip()
+API_URL   = (os.getenv("API_URL") or os.getenv("YT_API_URL") or "https://3-25-100-233.sslip.io").strip().rstrip("/")
+API_KEY   = (os.getenv("API_KEY") or os.getenv("YT_API_KEY") or "ZEFRONFREE489099703779N").strip()
 
 
 def _env_bool(name: str, default: bool) -> bool:
@@ -51,7 +51,7 @@ YT_STREAM_TIMEOUT = 900   # 15 min  — download / stream long songs
 
 # ── Start ─────────────────────────────────────────────────────────────────────
 START_PHOTOS = [
-    u for u in os.getenv("START_PHOTOS", "https://files.catbox.moe/jgt2vm.png").replace(",", " ").split()
+    u for u in os.getenv("START_PHOTOS", "https://i.imgur.com/c0CtlKS.jpeg").replace(",", " ").split()
     if u.strip()
 ]
 
