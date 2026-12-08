@@ -1,7 +1,10 @@
 # 🎵 BABYMUSIC
 <div align="center">
 
-<img src="https://files.catbox.moe/f084wg.png" alt="BABYMUSIC" width="100%">
+![Uploading IMG_20261128_024907.jpg…]()
+<img width="1080" height="2400" alt="Screenshot_2026-12-01-17-03-16-27_1c337646f29875672b5a61192b9010f9" src="https://github.com/user-attachments/assets/75c38d62-3525-47da-b805-de413c05494c" />
+<img width="1080" height="2400" alt="Screenshot_2026-12-01-17-25-00-48_1c337646f29875672b5a61192b9010f9" src="https://github.com/user-attachments/assets/f3633104-85e3-4fa9-a983-838033a6c664" />
+
 
 **Advanced Telegram VC Music Bot with Automatic Color-Changing Buttons.**
 Fast • Smooth • Powerful — runs on Render, Koyeb, Railway, Heroku, Voroa & any VPS.
