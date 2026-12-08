@@ -27,9 +27,9 @@ PING_IMG_URL     = os.getenv("PING_IMG_URL", "https://i.imgur.com/c0CtlKS.jpeg")
 SESSION_NAME     = os.getenv("SESSION_NAME", "GULABO")
 PORT             = int(os.getenv("PORT", 10000))
 
-# ── Download config (cookies first, API as fallback) ─────────────────────────
-API_URL   = (os.getenv("API_URL") or os.getenv("YT_API_URL") or "https://3-25-100-233.sslip.io").strip().rstrip("/")
-API_KEY   = (os.getenv("API_KEY") or os.getenv("YT_API_KEY") or "ZEFRONFREE489099703779N").strip()
+# ── Download config (Artist API first, plain yt-dlp fallback) ─────────────────
+API_URL   = (os.getenv("API_URL") or os.getenv("YT_API_URL") or "https://api.artistbotsapi.bond").strip().rstrip("/")
+API_KEY   = (os.getenv("API_KEY") or os.getenv("YT_API_KEY") or "Artistbots8tse6ftcryc6q").strip()
 
 
 def _env_bool(name: str, default: bool) -> bool:
@@ -39,9 +39,9 @@ def _env_bool(name: str, default: bool) -> bool:
     return val.strip().lower() in ("1", "true", "yes", "on")
 
 
-USE_COOKIES = _env_bool("USE_COOKIES", True)
+USE_COOKIES = _env_bool("USE_COOKIES", False)
 COOKIES_URL = [
-    u for u in os.getenv("COOKIES_URL", "https://batbin.me/trussers").replace(",", " ").split()
+    u for u in os.getenv("COOKIES_URL", "").replace(",", " ").split()
     if "batbin.me" in u
 ]
 COOKIES_DIR       = "cookies"
