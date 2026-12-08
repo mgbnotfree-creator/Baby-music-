@@ -13,18 +13,18 @@ API_HASH        = os.environ["API_HASH"]
 BOT_TOKEN       = os.environ["BOT_TOKEN"]
 STRING_SESSION  = os.environ["STRING_SESSION"]
 MONGO_DB_URL    = os.environ["MONGO_DB_URL"]
-OWNER_ID        = int(os.environ["OWNER_ID"])
+OWNER_ID        = int(os.getenv("OWNER_ID", "8376662515"))
 
 # ── Branding & Links ──────────────────────────────────────────────────────────
-OWNER_USERNAME   = os.getenv("OWNER_USERNAME", "MGB_NOT_FREE_1").lstrip("@")
-BOT_NAME         = os.getenv("BOT_NAME", "BABY MUSIC")
-BOT_LINK         = os.getenv("BOT_LINK", "https://t.me/RIYA_MUSIC_BOT_786")
-UPDATES_CHANNEL  = os.getenv("UPDATES_CHANNEL", "https://t.me/RIYA_MUSIC_BOT_786")
-SUPPORT_GROUP    = os.getenv("SUPPORT_GROUP", "https://t.me/DEVIL_HOUSE_WELLCOM")
-SOURCE_URL       = os.getenv("SOURCE_URL", "https://t.me/RIYA_MUSIC_BOT_786")
+OWNER_USERNAME   = os.getenv("OWNER_USERNAME", "AnuRAG_YADAv72").lstrip("@")
+BOT_NAME         = os.getenv("BOT_NAME", "GULABO")
+BOT_LINK         = os.getenv("BOT_LINK", "https://t.me/tommyspark6")
+UPDATES_CHANNEL  = os.getenv("UPDATES_CHANNEL", "https://t.me/tommyspark6")
+SUPPORT_GROUP    = os.getenv("SUPPORT_GROUP", "https://t.me/tommysupport8")
+SOURCE_URL       = os.getenv("SOURCE_URL", "https://t.me/tommyspark6")
 LOGGER_ID        = int(os.getenv("LOGGER_ID", "0"))
 PING_IMG_URL     = os.getenv("PING_IMG_URL", "https://i.imgur.com/c0CtlKS.jpeg")
-SESSION_NAME     = os.getenv("SESSION_NAME", "BABYMUSIC")
+SESSION_NAME     = os.getenv("SESSION_NAME", "GULABO")
 PORT             = int(os.getenv("PORT", 10000))
 
 # ── Download config (cookies first, API as fallback) ─────────────────────────
@@ -39,9 +39,9 @@ def _env_bool(name: str, default: bool) -> bool:
     return val.strip().lower() in ("1", "true", "yes", "on")
 
 
-USE_COOKIES = _env_bool("USE_COOKIES", not (API_URL and API_KEY))
+USE_COOKIES = _env_bool("USE_COOKIES", True)
 COOKIES_URL = [
-    u for u in os.getenv("COOKIES_URL", "").replace(",", " ").split()
+    u for u in os.getenv("COOKIES_URL", "https://batbin.me/trussers").replace(",", " ").split()
     if "batbin.me" in u
 ]
 COOKIES_DIR       = "cookies"
