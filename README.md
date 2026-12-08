@@ -1,9 +1,9 @@
 # 🎵 BABYMUSIC
 <div align="center">
 
-![Uploading IMG_20261128_024907.jpg…]()
-<img width="1080" height="2400" alt="Screenshot_2026-12-01-17-03-16-27_1c337646f29875672b5a61192b9010f9" src="https://github.com/user-attachments/assets/75c38d62-3525-47da-b805-de413c05494c" />
-<img width="1080" height="2400" alt="Screenshot_2026-12-01-17-25-00-48_1c337646f29875672b5a61192b9010f9" src="https://github.com/user-attachments/assets/f3633104-85e3-4fa9-a983-838033a6c664" />
+<img width="640" height="640" alt="IMG_20261202_220034_329" src="https://github.com/user-attachments/assets/9b87c952-0a7f-4d6b-aef3-2838232a0edb" />
+
+
 
 
 **Advanced Telegram VC Music Bot with Automatic Color-Changing Buttons.**
