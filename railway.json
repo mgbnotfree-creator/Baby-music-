@@ -1,0 +1,37 @@
+{
+  "$schema": "https://railway.app/railway.schema.json",
+  "build": {
+    "builder": "NIXPACKS"
+  },
+  "deploy": {
+    "startCommand": "python main.py",
+    "restartPolicyType": "ON_FAILURE",
+    "restartPolicyMaxRetries": 10
+  },
+  "variables": {
+    "API_ID": "",
+    "API_HASH": "",
+    "BOT_TOKEN": "",
+    "STRING_SESSION": "",
+    "MONGO_DB_URL": "",
+    "OWNER_ID": "",
+    "LOGGER_ID": "",
+    "API_URL": "",
+    "API_KEY": "",
+    "USE_COOKIES": "",
+    "COOKIES_URL": "",
+    "BOT_NAME": "BABY MUSIC",
+    "BOT_LINK": "",
+    "UPDATES_CHANNEL": "https://t.me/RIYA_MUSIC_BOT_786",
+    "SUPPORT_GROUP": "https://t.me/DEVIL_HOUSE_WELLCOM",
+    "START_PHOTOS": "https://files.catbox.moe/jgt2vm.png",
+    "PING_IMG_URL": "https://files.catbox.moe/ddzvc0.jpg",
+    "SESSION_NAME": "BABYMUSIC",
+    "PORT": "10000",
+    "MAX_DURATION_SECONDS": "1800",
+    "QUEUE_LIMIT": "20",
+    "COOLDOWN": "10",
+    "OWNER_USERNAME": "MGB_NOT_FREE_1",
+    "AUTO_COLOR_BUTTONS": "True"
+  }
+}
